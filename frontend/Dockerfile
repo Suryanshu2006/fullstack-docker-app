@@ -10,6 +10,8 @@ COPY package*.json ./
 # Install dependencies
 RUN npm install
 
+
+
 # Copy rest of the frontend code (src, public, etc.)
 COPY . .
 
